@@ -1,17 +1,9 @@
-#  About Me:
+## 🚀 About Me
 
-I'm **Dipmala Vijay Patil**, a **Computer Science Engineering student** from India, currently pursuing my B.Tech and focused on **Java Full Stack Development**.
-
-💻 I have knowledge of **Core Java, Object-Oriented Programming (OOP), Collections Framework, Exception Handling, JDBC, Servlets, and CRUD operations**.
-
-🌐 My technical skills include **HTML, CSS, JavaScript, React.js, and MySQL**, along with Java backend technologies such as **Hibernate and Spring Boot**.
-
-🚀 I enjoy building projects that solve real-world problems and applying my programming knowledge to develop practical applications.
-
-🌱 I continuously work on improving my coding, backend development, problem-solving, and teamwork skills through hands-on projects.
-
-🎯 **Goal:** To become a skilled **Java Full Stack Developer** and contribute to building reliable, scalable, and impactful software solutions.
-
+- 🎓 B.Tech CSE '28 | GHRCOEM, Jalgaon
+- 👩‍💻 Web Development Intern @ UptoSkills
+- 🤝 Interested in Open Source and collaborative development
+  
 ## 🌐 Connect With Me
 
 <p align="center">
@@ -66,64 +58,6 @@ I'm **Dipmala Vijay Patil**, a **Computer Science Engineering student** from Ind
 ![npm](https://img.shields.io/badge/npm-CB3837?style=for-the-badge&logo=npm&logoColor=white)
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
 
-## 🚀 Featured Projects
-
-### 🤖 InternVault AI – AI-Powered Internship Platform
-
-> An AI-powered platform designed to help students discover internship opportunities, improve their profiles, and get intelligent career guidance.
-
-**Tech Stack:** `AI` `HTML` `CSS` `JavaScript` `Java` `Spring Boot` `MySQL`
-
-### 🛍️ Aurel Luxury – Premium E-Commerce Website
-
-> A modern luxury shopping website designed to provide a premium online shopping experience with an elegant interface, product browsing, product details, shopping cart, and a seamless user experience.
-
-**Tech Stack:** `HTML` `CSS` `JavaScript` `Java` `Servlets` `JDBC` `MySQL`
-
-
-### 📚 DeskGuard – Smart Library Seat Allocation System
-
-> A web-based application that helps students reserve and manage library seats efficiently.
-
-**Tech Stack:** `Java` `HTML` `CSS` `JavaScript`
-
----
-### 🎤 Voice Biomarker Disease Tracking System
-
-> An AI-assisted healthcare project that analyzes voice samples to support disease monitoring and health assessment.
-
-**Tech Stack:** `AI` `HTML` `CSS` `JavaScript`
-
----
-
-### 💳 ATM PIN Verification System
-
-> A Java console application that securely verifies ATM PINs with a maximum of three attempts.
-
-**Tech Stack:** `Core Java`
-
----
-
-### ☕ Java Practice Repository
-
-> A collection of Java programs covering OOP, Collections Framework, Exception Handling, JDBC, Servlets, and problem-solving exercises.
-
-**Tech Stack:** `Core Java`
-
-## 🌱 Currently Learning
-
-* ☕ Java Full Stack Development
-* 📊 Data Structures & Algorithms (DSA)
-* 🚀 Building real-world projects to strengthen my development skills
-* 💡 Continuously exploring new technologies and improving my problem-solving abilities
-
-## 🎯 Goals
-
-* 💼 Secure a Java Full Stack Developer Internship
-* ☕ Master Spring Boot
-* 🚀 Build impactful real-world applications
-* 📚 Strengthen DSA and problem-solving skills
-* 🤝 Contribute to open-source projects
 
 ## 📊 GitHub Analytics Dashboard
 
